@@ -2,6 +2,8 @@
 
 利用Edge Function的KV持久化能力，实现一个轻量级的，无服务器的Key-Value存储接口抽象。
 
+该项目是 https://github.com/dreamreflex/serverlesslize 的一个实现实例
+
 ## 路由定义
 
 1. `/` 根目录不允许访问，给出404或者Method not allowed
